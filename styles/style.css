@@ -1,0 +1,56 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body {
+    background-color:rgb(29, 29, 29);
+    color:white;
+}
+
+body h1 {
+    font-size:2.5rem;
+    padding:50px;
+    text-align: center;
+}
+
+.container {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container div {
+    padding:10px;
+}
+
+.container div label {
+    font-size:1.5rem;
+}
+
+.container div input {
+    height:25px;
+    border:none;
+    border-radius:5px;
+}
+
+.container div button {
+    width:90px;
+    height:25px;
+    cursor:pointer;
+}
+
+.container div #mensagem {
+    font-size:1.5rem;
+}
+
+.container div ul {
+    font-size:1.5rem;
+}
+
+div ul li {
+    padding:5px;
+}
